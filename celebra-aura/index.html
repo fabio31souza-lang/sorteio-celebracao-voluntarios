@@ -13,18 +13,19 @@
 @font-face { font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-display: block; src: url("../fonts/archivo-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1E00-1E9F; }
 
 /* Versão telão LED: fundo escuro (o LED brilha só onde tem conteúdo), texto champanhe/dourado
-   bem contrastado e tudo grande, porque o painel tem poucos pixels. */
+   bem contrastado e tudo grande, porque o painel tem poucos pixels. O painel do evento está com
+   brilho baixo: cores no máximo de luminância e brilho dourado em volta do que importa. */
 :root {
   --ground: #0b0f05;
   --card: rgba(12, 16, 6, .94);
   --well: #070a03;
-  --line: rgba(232, 196, 110, .28);
-  --line-strong: rgba(232, 196, 110, .6);
-  --gold: #e3b54f;
-  --gold-hi: #f3d27a;
-  --gold-grad: linear-gradient(180deg, #f6da86 0%, #e0ae45 50%, #bd8723 100%);
-  --champ: #f7e9c2;
-  --champ-dim: #d8c893;
+  --line: rgba(245, 205, 120, .4);
+  --line-strong: rgba(250, 215, 130, .8);
+  --gold: #f2c45c;
+  --gold-hi: #ffdf8a;
+  --gold-grad: linear-gradient(180deg, #ffe7a0 0%, #f5c55a 50%, #dca23a 100%);
+  --champ: #fff6dc;
+  --champ-dim: #efe2b8;
   --ink: #161b06;
   --error: #ff9b7a;
   --r-card: 22px;
@@ -62,7 +63,7 @@ button { cursor: pointer; }
 .icon-btn svg { width: 24px; height: 24px; }
 
 main { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; padding-block: clamp(14px, 2.4vh, 32px) 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-.logo { display: block; width: 300px; max-width: 60vw; height: auto; }
+.logo { display: block; width: 300px; max-width: 60vw; height: auto; filter: drop-shadow(0 0 22px rgba(255, 215, 110, .45)); }
 
 /* ---------- card do sorteador ---------- */
 .card {
@@ -153,7 +154,7 @@ main { position: relative; z-index: 1; display: flex; flex-direction: column; al
   background: var(--gold-grad); color: var(--ink);
   font-weight: 900; font-size: 44px; letter-spacing: .01em; word-spacing: .1em;
   display: flex; align-items: center; justify-content: center; gap: 14px;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, .5);
+  box-shadow: 0 0 48px rgba(255, 210, 100, .45);
   transition: filter .2s, transform .2s var(--ease-out);
 }
 .draw-btn svg { width: 36px; height: 36px; transition: transform .25s var(--ease-out); }
@@ -184,7 +185,7 @@ main { position: relative; z-index: 1; display: flex; flex-direction: column; al
 .overlay.show { display: grid; }
 .count {
   font-weight: 900; font-size: min(60vh, 44vw); line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums;
-  color: var(--gold-hi); text-shadow: 0 16px 40px rgba(0, 0, 0, .6);
+  color: var(--gold-hi); text-shadow: 0 0 70px rgba(255, 215, 110, .65);
 }
 .count.tick { animation: tick 1s var(--ease-out) both; }
 @keyframes tick { 0% { transform: scale(1.35); opacity: 0; } 25% { opacity: 1; } 100% { transform: scale(.92); opacity: .9; } }
@@ -193,7 +194,7 @@ main { position: relative; z-index: 1; display: flex; flex-direction: column; al
 .result {
   width: 1180px; max-width: calc((100vw - 32px) / var(--z, 1)); max-height: calc((100vh - 32px) / var(--z, 1)); display: flex; flex-direction: column;
   background: #0c1006; border: 3px solid var(--gold); border-radius: 26px; overflow: hidden;
-  box-shadow: 0 30px 90px rgba(0, 0, 0, .7);
+  box-shadow: 0 0 90px rgba(255, 210, 100, .4);
   animation: rise .55s var(--ease-out) both;
 }
 @keyframes rise { from { transform: translateY(28px) scale(.97); opacity: 0; } to { transform: none; opacity: 1; } }
@@ -213,7 +214,7 @@ main { position: relative; z-index: 1; display: flex; flex-direction: column; al
   background: #151b09; color: var(--gold-hi);
   border: max(3px, calc(var(--fs) * .05)) solid var(--gold);
   font-weight: 900; font-size: var(--fs); letter-spacing: -.03em; font-variant-numeric: tabular-nums; line-height: 1;
-  box-shadow: 0 calc(var(--fs) * .1) calc(var(--fs) * .25) rgba(0, 0, 0, .55);
+  box-shadow: 0 0 calc(var(--fs) * .4) rgba(255, 210, 100, .5);
 }
 .ball.rolling { color: var(--champ-dim); border-color: var(--line-strong); box-shadow: none; }
 .ball.lock { animation: lock .7s var(--ease-out) both; }
