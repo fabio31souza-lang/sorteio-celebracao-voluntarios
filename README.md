@@ -9,6 +9,14 @@ Sorteador de números do evento Celebração Voluntários, com a identidade visu
 - **Tela cheia:** botão no canto superior direito ou tecla **F**.
 - Funciona sem internet: abra o `index.html` direto no Chrome.
 
+## Celebra Aura 2026 (evento corporativo, Pontes e Lacerda)
+
+Mesmo sorteador, com a identidade do evento: creme, linhas douradas, fitas e o logo Celebra AURA 2026.
+
+- **Offline:** `celebra-aura/Sorteio-Celebra-Aura-offline.html`, um arquivo só (fontes e imagens embutidas). Copie para o computador do evento e abra no Chrome; não precisa de internet nem de outra pasta.
+- **Online:** https://claude.ai/artifact/E5bHFeB3jxtwTzVji7471E (privado; compartilhe pela página).
+- Editar: mexa em `celebra-aura/index.html` e rode `python scripts/build_celebra_aura.py` para refazer o offline. O histórico fica salvo à parte do genérico (chave `sorteador-celebra-aura-2026-v1`).
+
 ## Versão genérica (qualquer evento)
 
 **Abrir:** https://fabio31souza-lang.github.io/sorteio-celebracao-voluntarios/generico/
