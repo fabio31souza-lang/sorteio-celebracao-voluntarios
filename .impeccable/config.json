@@ -20,6 +20,15 @@
         ],
         "createdAt": "2026-11-29T00:36:55.229Z",
         "reason": "user: asked for the layout of sorteio.com ('Faz igual ao site que te mandei'), whose result dialog has this icon tile over 'Resultado'"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "celebra-aura/index.html"
+        ],
+        "createdAt": "2026-12-05T22:11:38.234Z",
+        "reason": "Usuário, sobre o painel de LED do evento: 'o brilho está baixo mesmo'. O brilho dourado compensa o painel fraco."
       }
     ]
   }
