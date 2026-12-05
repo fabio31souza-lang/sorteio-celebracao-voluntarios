@@ -11,7 +11,7 @@ Sorteador de números do evento Celebração Voluntários, com a identidade visu
 
 ## Celebra Aura 2026 (evento corporativo, Pontes e Lacerda)
 
-Mesmo sorteador, com a identidade do evento: creme, linhas douradas, fitas e o logo Celebra AURA 2026.
+Mesmo sorteador, com a identidade do evento, na versão para o telão de LED: fundo escuro, texto champanhe e dourado grande, opções recolhidas e trava contra o modo escuro forçado do navegador.
 
 - **Offline:** `celebra-aura/Sorteio-Celebra-Aura-offline.html`, um arquivo só (fontes e imagens embutidas). Copie para o computador do evento e abra no Chrome; não precisa de internet nem de outra pasta.
 - **Online:** https://claude.ai/artifact/E5bHFeB3jxtwTzVji7471E (privado; compartilhe pela página).
